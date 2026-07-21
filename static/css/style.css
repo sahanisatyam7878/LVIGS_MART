@@ -1,0 +1,143 @@
+/* ===========================
+        HEADER
+=========================== */
+
+.header{
+
+    width:100%;
+
+    background:#111827;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+.navbar{
+
+    width:90%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+/* Logo */
+
+.logo h2{
+
+    color:#fff;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.logo span{
+
+    color:#10B981;
+
+}
+
+/* Menu */
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#10B981;
+
+}
+
+/* Buttons */
+
+.nav-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.login-btn{
+
+    text-decoration:none;
+
+    color:white;
+
+    border:2px solid #2563EB;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    background:#2563EB;
+
+}
+
+.register-btn{
+
+    text-decoration:none;
+
+    background:#10B981;
+
+    color:white;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(16,185,129,.4);
+
+}
